@@ -1,18 +1,20 @@
-# Counter v2.0
+# CounterV2
 
-An Android counter app built with Java and XML layouts.
+第一组 Android 计数器 V2.0。
 
-- `minSdk` / `targetSdk` / `compileSdk`: API 34
-- Tap `+` to increment, `−` to decrement, or `Reset` to return to 0.
-- The count is preserved when the Activity is recreated, such as during rotation.
-- Android Studio SDK path: `D:\Android\Sdk`
+## 组员
 
-Open this directory in Android Studio, wait for Gradle Sync, select an emulator or a phone with USB debugging enabled, and click Run.
+- 冯砚（组长）
+- 李尧
+- 刘幸福
+- 马悦
+- 田桂如
 
-You can also build from the project root:
+## 功能
 
-```powershell
-.\gradlew.bat assembleDebug
-```
+- 五位组员分别拥有独立计数器
+- 点击对应的 `+1` 按钮增加计数
+- 支持一键重置全部计数
+- Activity 重建后保留当前计数
 
-APK output: `app/build/outputs/apk/debug/app-debug.apk`.
+项目使用 Java、XML 布局和 Android API 34。
