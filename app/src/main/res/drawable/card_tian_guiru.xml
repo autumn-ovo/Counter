@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/tian_guiru_card" />
+    <stroke android:width="2dp" android:color="@color/tian_guiru_accent" />
+    <corners android:radius="20dp" />
+</shape>

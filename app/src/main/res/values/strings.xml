@@ -1,9 +1,17 @@
 <resources>
-    <string name="app_name">Counter v2.0</string>
-    <string name="screen_title">Counter</string>
-    <string name="creator_name">冯砚</string>
-    <string name="screen_subtitle">Tap a button to count</string>
-    <string name="decrease">−</string>
-    <string name="reset">Reset</string>
-    <string name="increase">+</string>
+    <string name="app_name">第一组计数器 V2.0</string>
+    <string name="group_title">第一组计数器 V2.0</string>
+    <string name="group_subtitle">五位组员 · 五个独立计数器</string>
+    <string name="member_feng_yan">冯砚（组长）的计数器</string>
+    <string name="member_li_yao">李尧的计数器</string>
+    <string name="member_liu_xingfu">刘幸福的计数器</string>
+    <string name="member_ma_yue">马悦的计数器</string>
+    <string name="member_tian_guiru">田桂如的计数器</string>
+    <string name="add_one">+1</string>
+    <string name="reset_all">全部重置</string>
+    <string name="add_for_feng_yan">增加冯砚的计数</string>
+    <string name="add_for_li_yao">增加李尧的计数</string>
+    <string name="add_for_liu_xingfu">增加刘幸福的计数</string>
+    <string name="add_for_ma_yue">增加马悦的计数</string>
+    <string name="add_for_tian_guiru">增加田桂如的计数</string>
 </resources>

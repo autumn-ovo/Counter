@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/feng_yan_card" />
+    <stroke android:width="2dp" android:color="@color/feng_yan_accent" />
+    <corners android:radius="20dp" />
+</shape>
