@@ -1,0 +1,8 @@
+<resources>
+    <color name="counter_background">#F4F6FB</color>
+    <color name="counter_primary">#3157D5</color>
+    <color name="counter_primary_dark">#2443AE</color>
+    <color name="counter_text">#17213A</color>
+    <color name="counter_muted">#71809D</color>
+    <color name="counter_white">#FFFFFF</color>
+</resources>

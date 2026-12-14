@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Counter v2.0</string>
+    <string name="screen_title">Counter</string>
+    <string name="creator_name">冯砚</string>
+    <string name="screen_subtitle">Tap a button to count</string>
+    <string name="decrease">−</string>
+    <string name="reset">Reset</string>
+    <string name="increase">+</string>
+</resources>

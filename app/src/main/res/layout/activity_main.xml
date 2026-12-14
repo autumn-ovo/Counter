@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/counter_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/screen_title"
+        android:textColor="@color/counter_text"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/creator_name"
+        android:textColor="@color/counter_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/screen_subtitle"
+        android:textColor="@color/counter_muted"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/count_text"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="40dp"
+        android:background="@color/counter_white"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="@color/counter_primary"
+        android:textSize="88sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/decrease_button"
+            android:layout_width="72dp"
+            android:layout_height="64dp"
+            android:contentDescription="Decrease count"
+            android:text="@string/decrease"
+            android:textSize="28sp" />
+
+        <Button
+            android:id="@+id/reset_button"
+            android:layout_width="wrap_content"
+            android:layout_height="64dp"
+            android:layout_marginHorizontal="16dp"
+            android:minWidth="112dp"
+            android:text="@string/reset"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/increase_button"
+            android:layout_width="72dp"
+            android:layout_height="64dp"
+            android:contentDescription="Increase count"
+            android:text="@string/increase"
+            android:textSize="28sp" />
+    </LinearLayout>
+
+</LinearLayout>

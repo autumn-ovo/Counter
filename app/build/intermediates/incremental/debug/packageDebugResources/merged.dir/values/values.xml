@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="counter_background">#F4F6FB</color>
+    <color name="counter_muted">#71809D</color>
+    <color name="counter_primary">#3157D5</color>
+    <color name="counter_primary_dark">#2443AE</color>
+    <color name="counter_text">#17213A</color>
+    <color name="counter_white">#FFFFFF</color>
+    <string name="app_name">Counter v2.0</string>
+    <string name="creator_name">冯砚</string>
+    <string name="decrease">−</string>
+    <string name="increase">+</string>
+    <string name="reset">Reset</string>
+    <string name="screen_subtitle">Tap a button to count</string>
+    <string name="screen_title">Counter</string>
+    <style name="Theme.CounterV2" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/counter_primary</item>
+        <item name="android:navigationBarColor">@color/counter_background</item>
+        <item name="android:statusBarColor">@color/counter_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

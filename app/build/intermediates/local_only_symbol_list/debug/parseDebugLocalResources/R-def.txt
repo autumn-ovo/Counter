@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color counter_background
+color counter_muted
+color counter_primary
+color counter_primary_dark
+color counter_text
+color counter_white
+id count_text
+id decrease_button
+id increase_button
+id reset_button
+layout activity_main
+string app_name
+string creator_name
+string decrease
+string increase
+string reset
+string screen_subtitle
+string screen_title
+style Theme.CounterV2
